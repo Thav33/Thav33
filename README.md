@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Victor Abolarin</h1>
-<h3 align="center">An ambitious problem solver with a passion and keen interest in web technologies and how it solves real life problems.</h3>
+<h1 align="center">Hi 👋, I'm Victor Abolarin <br>AI Automation Engineer | Backend Developer</br> </h1>
+<h3 align="center">Building intelligent enterprise solutions, AI-powered workflows and reliable backend systems.</h3>
 
 - 😊 Pronouns: He/him
 
@@ -17,6 +17,23 @@
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
+
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-742774?style=for-the-badge&logo=microsoftcopilot&logoColor=white)
+
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white)
+
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white)
+
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=thav33&show_icons=true&locale=en&layout=compact" alt="thav33" /></p>
 
