@@ -1,6 +1,5 @@
 <h1 align="center">Hi 👋, I'm Victor Abolarin <br>AI Automation Engineer | Backend Developer</br> </h1>
-<h3 align="center">Building intelligent enterprise solutions, AI-powered workflows and reliable backend systems.</h3>
-
+<br></br>
 <p>I build intelligent enterprise solutions and backend applications that solve practical business problems.
 
 I currently work in enterprise technical support and AI solution development, specialising in Microsoft Copilot Studio and the Power Platform. My work involves designing, developing and troubleshooting AI agents, automating business processes, integrating enterprise systems and helping organisations implement AI-powered solutions.
@@ -23,18 +22,7 @@ Alongside my enterprise AI experience, I am strengthening my backend engineering
 - API integrations, authentication and data handling
 - Automation governance, troubleshooting and ALM
 
-
-- 😊 Pronouns: He/him
-
-- 🌱 I’m currently learning **JavaScript, NodeJS**
-
-- 👯 I’m looking to collaborate on **JavaScript/NodeJS related projects**
-
-- 😊 I’m looking for help with open source projects, hackathons, internships, and entry-level opportunities.
-
-- 💼 Job interests: Software Engineer, Backend Engineer (Intern or Junior level).
-
-- 📫 You can contact me by emailing iam.victor@yahoo.co.uk.
+- 📫 Contact: victor.abolarin@icloud.com | https://www.linkedin.com/in/victor-abolarin
 
 <p align="left">
 </p>
