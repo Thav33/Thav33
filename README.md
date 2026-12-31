@@ -19,11 +19,12 @@ Alongside my enterprise AI experience, I am strengthening my backend engineering
 
   
 <h4>Backend Engineering</h4> 
+
   - Python and backend application development
   - FastAPI
   - Node.js
   - SQL and database management
-    
+
 <p align="left">
 </p>
 
