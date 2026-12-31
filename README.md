@@ -7,8 +7,9 @@ I currently work in enterprise technical support and AI solution development, sp
 Alongside my enterprise AI experience, I am strengthening my backend engineering capabilities, with a focus on Python, API development, databases, software architecture and building reliable applications.
 </p>
 
-<h4>What I Work On: AI Automation & Enterprise Solutions</h4>
+<h4>What I Work On: </h4>
 
+<h4>AI Automation & Enterprise Solutions</h4>
 
   - Microsoft Copilot Studio and conversational AI agents
   - Microsoft Power Automate and Agent Flows
