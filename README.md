@@ -12,7 +12,7 @@ Alongside my enterprise AI experience, I am strengthening my backend engineering
 <h4>AI Automation & Enterprise Solutions</h4>
 
   - Microsoft Copilot Studio and conversational AI agents
-  - Microsoft Power Automate and Agent Flows
+  - Microsoft Power Automate, Agent Flows and n8n
   - Power Apps and Microsoft Dataverse
   - AI agent orchestration and knowledge integration
   - Automation governance, troubleshooting and ALM
